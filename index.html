@@ -1,0 +1,1097 @@
+<!-- =========================================================
+     SRASADESA — index.html
+     Sego Sambel & Seafood | Warisan Rasa
+     Sample Portfolio by KAIZEN (kaizen.dev)
+     ========================================================= -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srasadesa — Sego Sambel & Seafood Pedas Nampol di Madiun</title>
+  <meta name="description" content="Destinasi kuliner unik dengan konsep pedesaan Jawa di Kota Madiun. Sego sambel pedas, seafood segar, suasana desa instagramable. Jl. Jawa No.8, Kartoharjo. Halal certified.">
+  <meta name="keywords" content="srasadesa madiun, sego sambel madiun, seafood madiun, restoran desa madiun, kuliner madiun halal">
+  <meta property="og:title" content="Srasadesa — Warisan Rasa Sego Sambel & Seafood">
+  <meta property="og:description" content="Pedes e Nampol Yo! Sego Sambel & Seafood autentik di tengah kota Madiun.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =========================================================
+     NAVBAR
+     ========================================================= -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Navigasi Utama">
+  <div class="container">
+    <div class="nav-inner">
+
+      <!-- Logo + Halal -->
+      <div style="display:flex; align-items:center; gap:14px;">
+        <a href="#beranda" class="nav-logo" aria-label="Srasadesa — Beranda">
+          <div class="logo-text-wrap">
+            <span class="logo-main"><span>S</span>RASADESA</span>
+            <span class="logo-sub">Sego Sambel &amp; Seafood</span>
+          </div>
+        </a>
+        <div class="badge-halal" aria-label="Tersertifikasi Halal">
+          <i class="fa-solid fa-check"></i> Halal
+        </div>
+      </div>
+
+      <!-- Nav links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#suasana">Suasana</a></li>
+        <li><a href="#fasilitas">Fasilitas</a></li>
+        <li><a href="#lokasi">Lokasi</a></li>
+        <li>
+          <a href="tel:081234132008" class="btn-nav-reservasi" id="nav-reservasi">
+            <i class="fa-solid fa-phone"></i> Reservasi
+          </a>
+        </li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigasi Mobile">
+  <button class="mobile-menu-close" id="mobile-close" aria-label="Tutup menu">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+  <a href="#beranda">Beranda</a>
+  <a href="#menu">Menu</a>
+  <a href="#suasana">Suasana</a>
+  <a href="#fasilitas">Fasilitas</a>
+  <a href="#lokasi">Lokasi</a>
+  <a href="tel:081234132008" class="mobile-menu-cta">📞 Reservasi</a>
+</div>
+
+
+<!-- =========================================================
+     HERO
+     ========================================================= -->
+<section id="beranda" aria-label="Halaman Utama">
+  <div class="container">
+    <div class="hero-inner">
+
+      <!-- Konten kiri -->
+      <div class="hero-content">
+        <div class="hero-badge-spicy">
+          🌶 Pedas Nampol Sejak Hari Pertama
+        </div>
+
+        <h1 class="hero-h1">
+          Sego Sambel<br>
+          <em>Pedas</em><br>
+          Warisan Desa.
+        </h1>
+
+        <p class="hero-tagline">
+          Resep #WarisanRasaSrasadesa yang sudah menemani<br>
+          lidah Madiun dari generasi ke generasi.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#menu" class="btn-primary-red" id="hero-lihat-menu">
+            🌶 Lihat Menu
+          </a>
+          <a href="#lokasi" class="btn-outline-hijau" id="hero-ke-sini">
+            <i class="fa-solid fa-location-dot"></i> Ke Sini Yuk
+          </a>
+        </div>
+
+        <div class="hero-strip">
+          <div class="strip-item-desa">
+            <div class="strip-icon-desa">🏅</div>
+            <span class="strip-title">Halal Certified</span>
+            <span class="strip-detail">ID35110005490350123</span>
+          </div>
+          <div class="strip-item-desa">
+            <div class="strip-icon-desa">🌶</div>
+            <span class="strip-title">Pedas Nampol</span>
+            <span class="strip-detail">Bisa Request Level</span>
+          </div>
+          <div class="strip-item-desa">
+            <div class="strip-icon-desa">🍃</div>
+            <span class="strip-title">Konsep Desa</span>
+            <span class="strip-detail">di Tengah Kota</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual kanan -->
+      <div class="hero-visual">
+        <div class="hero-img-desa">
+          <img
+            src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&h=600&fit=crop&auto=format&q=80"
+            alt="Sego Sambel Srasadesa — Warisan Rasa Pedas Nampol"
+            loading="eager"
+          >
+          <div class="hero-img-caption-desa">
+            <span class="tag">🌶 Warisan Rasa</span>
+            <span class="title">Srasadesa</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     TENTANG SRASADESA
+     ========================================================= -->
+<section id="about" class="section-padding" aria-label="Tentang Srasadesa">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Teks kiri -->
+      <div class="fade-in">
+        <span class="section-tag">Tentang Kami</span>
+        <h2 class="section-h2">Warisan Rasa<br>dari Dapur Desa</h2>
+        <hr class="divider-desa">
+
+        <p>
+          Srasadesa hadir dengan satu misi sederhana: membawa cita rasa dapur desa
+          ke tengah kota Madiun — tanpa mengorbankan keautentikan bumbu dan resepnya.
+        </p>
+        <p>
+          Di sini, kamu tidak hanya makan. Kamu mampir ke desa. Ke pasar jajan,
+          ke angkringan sate, ke sawah yang asri. Semua ada dalam satu tempat —
+          di Jl. Jawa No.8.
+        </p>
+
+        <div class="about-quote">
+          <p>
+            "Sego Sambel Srasadesa, Pedes e Nampol Yo, sing gak kuat pedes iso milih
+            Ayam Goreng, Lele, Iwak Asin, Rawon yo!"
+          </p>
+          <cite>— Pesan dari dapur Srasadesa</cite>
+        </div>
+      </div>
+
+      <!-- Stats kanan -->
+      <div class="about-stats fade-in">
+        <div class="stat-card-desa">
+          <div class="stat-num">2.1K+</div>
+          <div class="stat-icon-desa"><i class="fa-brands fa-google"></i></div>
+          <div class="stat-desc">Ulasan<br>Google</div>
+        </div>
+        <div class="stat-card-desa">
+          <div class="stat-num">#4</div>
+          <div class="stat-icon-desa"><i class="fa-solid fa-trophy"></i></div>
+          <div class="stat-desc">Restoran Terbaik<br>Tripadvisor Madiun</div>
+        </div>
+        <div class="stat-card-desa">
+          <div class="stat-num">15K</div>
+          <div class="stat-icon-desa"><i class="fa-brands fa-instagram"></i></div>
+          <div class="stat-desc">Followers<br>Instagram</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     KEUNIKAN SRASADESA
+     ========================================================= -->
+<section id="keunikan" class="section-padding" aria-label="Keunikan Srasadesa">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">Yang Beda dari Lainnya</span>
+      <h2 class="section-h2">Yang Bikin Srasadesa Beda</h2>
+      <p class="section-sub">Bukan cuma restoran biasa — ini pengalaman desa di tengah kota.</p>
+    </div>
+
+    <div class="keunikan-grid">
+      <div class="keunikan-card fade-in">
+        <span class="keunikan-emoji">🌾</span>
+        <h3>Konsep Desa di Kota</h3>
+        <p>Suasana pedesaan Jawa yang asri, sejuk, dan instagramable — ada di jantung Kota Madiun.</p>
+      </div>
+      <div class="keunikan-card fade-in">
+        <span class="keunikan-emoji">🛒</span>
+        <h3>Pasar Jajan Tradisional</h3>
+        <p>Bubur sumsum, rujak buah, gorengan jadul — jajanan pasar khas ada semua di sini.</p>
+      </div>
+      <div class="keunikan-card fade-in">
+        <span class="keunikan-emoji">🍢</span>
+        <h3>Angkringan Sate</h3>
+        <p>Sate-satean dibakar langsung di depanmu dengan arang. Aroma yang bikin ngiler dari jarak jauh.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     MENU UTAMA
+     ========================================================= -->
+<section id="menu" class="section-padding" aria-label="Menu Srasadesa">
+  <div class="container">
+    <span class="section-tag">Menu Pilihan</span>
+    <h2 class="section-h2">Warisan Rasa Srasadesa</h2>
+    <p class="section-sub" style="color:var(--merah-sambel); font-style:italic;">
+      "Sing gak kuat pedes iso milih menu lain yo!"
+    </p>
+
+    <!-- Tabs -->
+    <div class="menu-tabs fade-in" role="tablist">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-target="tab-sego" id="btn-sego">
+        🌶 Sego Sambel
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-target="tab-seafood" id="btn-seafood">
+        🦑 Seafood
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-target="tab-lauk" id="btn-lauk">
+        🍗 Lauk &amp; Pendamping
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-target="tab-minuman" id="btn-minuman">
+        🥛 Minuman
+      </button>
+    </div>
+
+    <!-- ---- TAB: SEGO SAMBEL ---- -->
+    <div class="menu-panel active" id="tab-sego" role="tabpanel" aria-labelledby="btn-sego">
+      <div style="font-size:13px; color:var(--teks-sub); font-style:italic; margin-bottom:20px; text-align:center;">
+        Semua sego sambel disajikan dengan nasi putih hangat + sambel pilihan
+      </div>
+
+      <div class="menu-grid-desa">
+
+        <div class="menu-row fade-in">
+          <div class="menu-row-icon">🍚</div>
+          <div class="menu-row-info">
+            <div class="menu-row-name">
+              Sego Sambel Cumi Hitam Pete
+              <span class="badge-rek">⭐ Rekomendasi</span>
+              <span class="spicy">🌶🌶🌶</span>
+            </div>
+            <div class="menu-row-desc">Cumi hitam + pete + sambal pedas nampol khas Srasadesa</div>
+          </div>
+          <div class="menu-row-price">Rp 28.000</div>
+        </div>
+
+        <div class="menu-row fade-in">
+          <div class="menu-row-icon">🥩</div>
+          <div class="menu-row-info">
+            <div class="menu-row-name">
+              Sego Sambel Krengsengan Daging Pete
+              <span class="badge-rek">⭐ Rekomendasi</span>
+              <span class="spicy">🌶🌶🌶</span>
+            </div>
+            <div class="menu-row-desc">Daging sapi krengsengan + pete + sambal — juara rasa</div>
+          </div>
+          <div class="menu-row-price">Rp 30.000</div>
+        </div>
+
+        <div class="menu-row fade-in">
+          <div class="menu-row-icon">🍗</div>
+          <div class="menu-row-info">
+            <div class="menu-row-name">
+              Sego Sambel Ayam Kampung Srasadesa
+              <span class="badge-rek">⭐ Rekomendasi</span>
+              <span class="spicy">🌶🌶</span>
+            </div>
+            <div class="menu-row-desc">Ayam kampung goreng garing dengan sambel khas Srasadesa</div>
+          </div>
+          <div class="menu-row-price">Rp 25.000</div>
+        </div>
+
+        <div class="menu-row fade-in">
+          <div class="menu-row-icon">🔥</div>
+          <div class="menu-row-info">
+            <div class="menu-row-name">
+              Sego Sambel Ayam Bakar Sagu Tempong
+              <span class="badge-pedes">🌶 Pedes Nampol</span>
+              <span class="spicy">🌶🌶🌶</span>
+            </div>
+            <div class="menu-row-desc">Ayam bakar sagu dengan sambel tempong yang membakar</div>
+          </div>
+          <div class="menu-row-price">Rp 27.000</div>
+        </div>
+
+        <div class="menu-row fade-in">
+          <div class="menu-row-icon">🦆</div>
+          <div class="menu-row-info">
+            <div class="menu-row-name">
+              Sego Sambel Pencit Bebek Goreng Pete
+              <span class="spicy">🌶🌶🌶</span>
+            </div>
+            <div class="menu-row-desc">Bebek goreng crispy + pete + sambel pencit mangga muda</div>
+          </div>
+          <div class="menu-row-price">Rp 32.000</div>
+        </div>
+
+        <div class="menu-row fade-in">
+          <div class="menu-row-icon">🫀</div>
+          <div class="menu-row-info">
+            <div class="menu-row-name">Sego Sambel Babat Goreng <span class="spicy">🌶🌶</span></div>
+            <div class="menu-row-desc">Babat sapi goreng crispy dengan bumbu yang meresap</div>
+          </div>
+          <div class="menu-row-price">Rp 26.000</div>
+        </div>
+
+        <div class="menu-row fade-in">
+          <div class="menu-row-icon">🐟</div>
+          <div class="menu-row-info">
+            <div class="menu-row-name">Sego Sambel Iwak Tongkol <span class="spicy">🌶🌶</span></div>
+            <div class="menu-row-desc">Ikan tongkol bumbu bakar dengan sambel khas yang gurih</div>
+          </div>
+          <div class="menu-row-price">Rp 20.000</div>
+        </div>
+
+        <div class="menu-row fade-in">
+          <div class="menu-row-icon">🐠</div>
+          <div class="menu-row-info">
+            <div class="menu-row-name">Sego Sambel Iwak Asin <span class="spicy">🌶</span></div>
+            <div class="menu-row-desc">Ikan asin pilihan, gurih dan berkarakter khas desa</div>
+          </div>
+          <div class="menu-row-price">Rp 18.000</div>
+        </div>
+
+        <div class="menu-row fade-in">
+          <div class="menu-row-icon">🐡</div>
+          <div class="menu-row-info">
+            <div class="menu-row-name">Sego Sambel Lele Goreng <span class="spicy">🌶</span></div>
+            <div class="menu-row-desc">Lele goreng garing dengan sambel tradisional Srasadesa</div>
+          </div>
+          <div class="menu-row-price">Rp 20.000</div>
+        </div>
+
+        <div class="menu-row fade-in">
+          <div class="menu-row-icon">🍲</div>
+          <div class="menu-row-info">
+            <div class="menu-row-name">Sego Sambel Rawon <span class="spicy">🌶</span></div>
+            <div class="menu-row-desc">Rawon hitam pekat dengan nasi sambel — paduan klasik Jawa</div>
+          </div>
+          <div class="menu-row-price">Rp 22.000</div>
+        </div>
+
+        <div class="menu-row fade-in" style="grid-column: 1 / -1; border: 2px solid var(--merah-pale); background: var(--merah-pale);">
+          <div class="menu-row-icon" style="background:var(--merah-sambel); color:white;">⚠️</div>
+          <div class="menu-row-info">
+            <div class="menu-row-name">
+              Sayur Lodeh Srasadesa
+              <span class="badge-rek">⭐ Rekomendasi</span>
+              <span class="badge-pedes">💀 SANGAT PEDAS</span>
+              <span class="spicy">🌶🌶🌶</span>
+            </div>
+            <div class="menu-row-desc" style="color:var(--merah-gelap);">
+              ⚠️ Peringatan: Sayur lodeh khas Srasadesa yang terkenal dengan kepedasan ekstremnya!
+            </div>
+          </div>
+          <div class="menu-row-price" style="color:var(--merah-gelap);">Rp 15.000</div>
+        </div>
+
+      </div>
+
+      <!-- Aneka Sambel -->
+      <div class="sambel-heading">🌶 Aneka Sambel (Add-on)</div>
+      <div class="sambel-grid fade-in">
+        <div class="sambel-chip">Sambel Tempong 🌶🌶🌶</div>
+        <div class="sambel-chip">Sambel Pencit 🌶🌶</div>
+        <div class="sambel-chip">Sambel Terasi 🌶🌶</div>
+        <div class="sambel-chip">Sambel Bawang 🌶</div>
+        <div class="sambel-chip">Sambel Tempe 🌶</div>
+        <div class="sambel-chip">Sambel Telong 🌶</div>
+      </div>
+    </div>
+
+    <!-- ---- TAB: SEAFOOD ---- -->
+    <div class="menu-panel" id="tab-seafood" role="tabpanel" aria-labelledby="btn-seafood">
+      <div class="menu-list-full fade-in">
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🦑</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">
+              Cumi Hitam Pete
+              <span class="badge-rek">⭐ Rekomendasi</span>
+              <span class="spicy">🌶🌶🌶</span>
+            </div>
+            <div class="menu-row-full-desc">Cumi dengan tinta hitam + pete + sambal pedas — favorit pelanggan!</div>
+          </div>
+          <div class="menu-row-full-price">Rp 35.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🦑</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Cumi Bakar / Goreng <span class="spicy">🌶🌶</span></div>
+            <div class="menu-row-full-desc">Cumi segar dibakar atau digoreng dengan bumbu khas desa</div>
+          </div>
+          <div class="menu-row-full-price">Rp 32.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🦐</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Udang Bakar Bumbu Desa <span class="spicy">🌶🌶</span></div>
+            <div class="menu-row-full-desc">Udang segar dibakar dengan bumbu rahasia dapur desa</div>
+          </div>
+          <div class="menu-row-full-price">Rp 38.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🐟</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Ikan Bakar Bumbu Rujak <span class="spicy">🌶🌶</span></div>
+            <div class="menu-row-full-desc">Ikan segar dibakar dengan bumbu rujak asam pedas yang khas</div>
+          </div>
+          <div class="menu-row-full-price">Rp 30.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🐡</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Lele Bakar / Goreng <span class="spicy">🌶</span></div>
+            <div class="menu-row-full-desc">Lele segar pilihan, dibakar atau digoreng sesuai selera</div>
+          </div>
+          <div class="menu-row-full-price">Rp 22.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🦀</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Kepiting Saus Padang <span class="spicy">🌶🌶🌶</span></div>
+            <div class="menu-row-full-desc">Kepiting segar dengan saus Padang merah yang pedas menggebu</div>
+          </div>
+          <div class="menu-row-full-price">Rp 45.000</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ---- TAB: LAUK ---- -->
+    <div class="menu-panel" id="tab-lauk" role="tabpanel" aria-labelledby="btn-lauk">
+      <div class="menu-list-full fade-in">
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🍗</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Ayam Kampung Goreng</div>
+            <div class="menu-row-full-desc">Ayam kampung goreng garing, crispy di luar juicy di dalam</div>
+          </div>
+          <div class="menu-row-full-price">Rp 22.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🔥</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Ayam Bakar Kecap</div>
+            <div class="menu-row-full-desc">Ayam bakar dengan kecap manis Jawa yang meresap sempurna</div>
+          </div>
+          <div class="menu-row-full-price">Rp 25.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🦆</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Bebek Goreng Pete</div>
+            <div class="menu-row-full-desc">Bebek goreng pete — perpaduan garing dan berani</div>
+          </div>
+          <div class="menu-row-full-price">Rp 30.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🥩</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Empal Goreng</div>
+            <div class="menu-row-full-desc">Daging sapi gepuk dengan bumbu meresap, digoreng garing</div>
+          </div>
+          <div class="menu-row-full-price">Rp 27.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🫀</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Babat Goreng</div>
+            <div class="menu-row-full-desc">Babat sapi yang dimasak hingga empuk lalu digoreng</div>
+          </div>
+          <div class="menu-row-full-price">Rp 26.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🥬</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Ka Kangkung</div>
+            <div class="menu-row-full-desc">Kangkung tumis bumbu khas — sederhana tapi bikin nagih</div>
+          </div>
+          <div class="menu-row-full-price">Rp 13.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🫘</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Tempe / Tahu Goreng</div>
+            <div class="menu-row-full-desc">Tempe atau tahu goreng crispy, pelengkap sempurna sego sambel</div>
+          </div>
+          <div class="menu-row-full-price">Rp 8.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🛒</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Gorengan Pasar <span class="badge-rek">Pasar Jajan</span></div>
+            <div class="menu-row-full-desc">Berbagai gorengan tradisional dari pasar jajan Srasadesa (per biji)</div>
+          </div>
+          <div class="menu-row-full-price">Rp 3.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🌽</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Jagung Dadar</div>
+            <div class="menu-row-full-desc">Jagung muda dadar gurih — cemilan khas desa yang unik</div>
+          </div>
+          <div class="menu-row-full-price">Rp 12.000</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ---- TAB: MINUMAN ---- -->
+    <div class="menu-panel" id="tab-minuman" role="tabpanel" aria-labelledby="btn-minuman">
+      <div class="menu-list-full fade-in">
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🍵</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">
+              Teh Serai Leci
+              <span class="badge-rek">⭐ Favorit!</span>
+            </div>
+            <div class="menu-row-full-desc">Segar &amp; unik — kesegaran yang belum pernah kamu rasakan sebelumnya!</div>
+          </div>
+          <div class="menu-row-full-price">Rp 12.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🍵</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Teh Markisa</div>
+            <div class="menu-row-full-desc">Teh dengan aroma markisa segar — menyejukkan tenggorokan</div>
+          </div>
+          <div class="menu-row-full-price">Rp 10.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🍧</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Es Campur Desa</div>
+            <div class="menu-row-full-desc">Es campur dengan isian khas desa — segar, manis, merakyat</div>
+          </div>
+          <div class="menu-row-full-price">Rp 15.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🍹</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Jus Buah Segar</div>
+            <div class="menu-row-full-desc">Berbagai pilihan jus buah segar untuk menyeimbangkan pedasmu</div>
+          </div>
+          <div class="menu-row-full-price">Rp 15.000 – 18.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">🧋</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Es Teh Manis / Tawar</div>
+            <div class="menu-row-full-desc">Teman setia sambel — es teh yang tidak pernah salah</div>
+          </div>
+          <div class="menu-row-full-price">Rp 5.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">☕</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Teh Panas</div>
+            <div class="menu-row-full-desc">Teh panas sederhana — hangat dan menenangkan</div>
+          </div>
+          <div class="menu-row-full-price">Rp 5.000</div>
+        </div>
+
+        <div class="menu-row-full">
+          <div class="menu-row-icon" style="background:var(--hijau-pale); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;">💧</div>
+          <div class="menu-row-full-info">
+            <div class="menu-row-full-name">Air Mineral</div>
+            <div class="menu-row-full-desc">Botol atau gelas</div>
+          </div>
+          <div class="menu-row-full-price">Rp 5.000</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =========================================================
+     LEVEL PEDAS GUIDE
+     ========================================================= -->
+<section id="level-pedas" aria-label="Level Pedas Guide">
+  <div class="container">
+    <h2 class="level-heading fade-in">Berapa Level Pedesmu? 🌶</h2>
+    <p class="level-sub fade-in">Pilih tantanganmu — dari aman sampai nekad!</p>
+
+    <div class="level-grid">
+      <div class="spicy-card level-aman fade-in">
+        <span class="spicy-emoji">🌿</span>
+        <span class="spicy-level-name">AMAN</span>
+        <div class="spicy-examples">
+          Ayam Goreng,<br>Rawon,<br>Lele,<br>Iwak Asin
+        </div>
+      </div>
+      <div class="spicy-card level-sedang fade-in">
+        <span class="spicy-emoji">🌶</span>
+        <span class="spicy-level-name">SEDANG</span>
+        <div class="spicy-examples">
+          Sego Sambel Tongkol,<br>Iwak Asin,<br>Sambel Bawang
+        </div>
+      </div>
+      <div class="spicy-card level-pedes fade-in">
+        <span class="spicy-emoji">🌶🌶</span>
+        <span class="spicy-level-name">PEDES</span>
+        <div class="spicy-examples">
+          Sego Sambel<br>Krengsengan<br>Daging,<br>Cumi Goreng
+        </div>
+      </div>
+      <div class="spicy-card level-nampol fade-in">
+        <span class="spicy-emoji">🌶🌶🌶</span>
+        <span class="spicy-level-name">NAMPOL</span>
+        <div class="spicy-examples">
+          Cumi Hitam Pete,<br>Ayam Bakar<br>Tempong,<br>Sambel Tempong
+        </div>
+      </div>
+      <div class="spicy-card level-gila fade-in">
+        <span class="spicy-emoji">💀🌶🌶🌶</span>
+        <span class="spicy-level-name">GILA!</span>
+        <div class="spicy-examples">
+          Sayur Lodeh<br>Srasadesa<br>Extra 🔥<br>(Banyak yang nyerah!)
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     SUASANA / GALERI
+     ========================================================= -->
+<section id="suasana" class="section-padding" aria-label="Suasana Srasadesa">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">Galeri Suasana</span>
+      <h2 class="section-h2">Bukan Cuma Makan —<br>Ini Pengalaman</h2>
+      <p class="section-sub">Suasana desa autentik yang bikin kamu lupa pulang.</p>
+    </div>
+
+    <div class="galeri-bento-desa fade-in">
+
+      <!-- Large: Area Makan Utama -->
+      <div class="bento-desa">
+        <img
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&h=960&fit=crop&auto=format&q=80"
+          alt="Area Makan Utama Srasadesa — Suasana Pedesaan Jawa"
+          loading="lazy"
+        >
+        <div class="bento-desa-overlay">
+          <div class="ig-tag">📸 @srasadesa</div>
+          <div class="caption">Area Makan Utama</div>
+        </div>
+      </div>
+
+      <!-- Pasar Jajan -->
+      <div class="bento-desa">
+        <img
+          src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=600&h=400&fit=crop&auto=format&q=80"
+          alt="Pasar Jajan Tradisional Srasadesa"
+          loading="lazy"
+        >
+        <div class="bento-desa-overlay">
+          <div class="ig-tag">📸 @srasadesa</div>
+          <div class="caption">Pasar Jajan Tradisional</div>
+        </div>
+      </div>
+
+      <!-- Spot Foto -->
+      <div class="bento-desa">
+        <img
+          src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&h=400&fit=crop&auto=format&q=80"
+          alt="Spot Foto Instagramable Srasadesa"
+          loading="lazy"
+        >
+        <div class="bento-desa-overlay">
+          <div class="ig-tag">📸 @srasadesa</div>
+          <div class="caption">Spot Foto Instagramable</div>
+        </div>
+      </div>
+
+      <!-- Area Outdoor -->
+      <div class="bento-desa">
+        <img
+          src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&h=400&fit=crop&auto=format&q=80"
+          alt="Area Outdoor Asri Srasadesa"
+          loading="lazy"
+        >
+        <div class="bento-desa-overlay">
+          <div class="ig-tag">📸 @srasadesa</div>
+          <div class="caption">Area Outdoor Asri</div>
+        </div>
+      </div>
+
+      <!-- Angkringan Sate -->
+      <div class="bento-desa">
+        <img
+          src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&h=400&fit=crop&auto=format&q=80"
+          alt="Angkringan Sate Srasadesa"
+          loading="lazy"
+        >
+        <div class="bento-desa-overlay">
+          <div class="ig-tag">📸 @srasadesa</div>
+          <div class="caption">Angkringan Sate</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     FASILITAS
+     ========================================================= -->
+<section id="fasilitas" class="section-padding" aria-label="Fasilitas">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">Fasilitas</span>
+      <h2 class="section-h2">Srasadesa Lengkap<br>Buat Semua</h2>
+    </div>
+
+    <div class="fasilitas-grid-desa">
+
+      <div class="fasilitas-card-desa fade-in">
+        <span class="fasilitas-emoji">🍃</span>
+        <h3>Ruangan Indoor AC</h3>
+        <p>Sejuk, bersih, non-smoking — nyaman untuk keluarga dan rapat santai.</p>
+      </div>
+
+      <div class="fasilitas-card-desa fade-in">
+        <span class="fasilitas-emoji">🌿</span>
+        <h3>Area Outdoor Asri</h3>
+        <p>Suasana desa yang hijau dan sejuk — makan di bawah rindangnya pohon.</p>
+      </div>
+
+      <div class="fasilitas-card-desa fade-in">
+        <span class="fasilitas-emoji">🪑</span>
+        <h3>Baby Chair Tersedia</h3>
+        <p>Aman dan nyaman untuk keluarga muda yang membawa si kecil.</p>
+      </div>
+
+      <div class="fasilitas-card-desa fade-in">
+        <span class="fasilitas-emoji">📸</span>
+        <h3>Banyak Spot Foto</h3>
+        <p>Setiap sudut Srasadesa dirancang instagramable — siapkan ponselmu!</p>
+      </div>
+
+      <div class="fasilitas-card-desa fade-in">
+        <span class="fasilitas-emoji">🛵</span>
+        <h3>GoFood &amp; GrabFood</h3>
+        <p>Pesan dari rumah juga bisa — Srasadesa hadir di aplikasi favoritmu.</p>
+      </div>
+
+      <div class="fasilitas-card-desa fade-in">
+        <span class="fasilitas-emoji">🏅</span>
+        <h3>Sertifikasi Halal Resmi</h3>
+        <p>Terjamin halal dengan sertifikat resmi ID35110005490350123.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     TESTIMONI
+     ========================================================= -->
+<section id="testimoni" class="section-padding" aria-label="Testimoni">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">Testimoni</span>
+      <h2 class="section-h2">Mereka yang Sudah<br>Merasakan</h2>
+    </div>
+
+    <div class="testi-grid-desa">
+
+      <div class="testi-card-desa fade-in">
+        <div class="testi-qmark">"</div>
+        <p class="testi-text-desa">
+          Rekomen banget makan malam di Srasadesa, tempatnya bersih,
+          suasananya nyaman, pelayanannya ramah, penyajiannya cepat.
+          Mantap banget pokoknya!
+        </p>
+        <div class="testi-footer-desa">
+          <div class="testi-avatar-desa"><i class="fa-solid fa-user"></i></div>
+          <div class="testi-info-desa">
+            <strong>Pengunjung Tripadvisor</strong>
+            <span>Tripadvisor Review</span>
+            <div class="testi-stars-desa">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              &nbsp;4.7/5
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card-desa fade-in">
+        <div class="testi-qmark">"</div>
+        <p class="testi-text-desa">
+          The place is good — 9/10! Non-smoking AC room available. The Sego
+          Sambel Ayam Kampung and Krengsengan Daging Pete were really, really,
+          really spicy! Must try the Teh Serai Leci — freshness you've never
+          tasted before.
+        </p>
+        <div class="testi-footer-desa">
+          <div class="testi-avatar-desa"><i class="fa-solid fa-user"></i></div>
+          <div class="testi-info-desa">
+            <strong>International Visitor</strong>
+            <span>Google Review</span>
+            <div class="testi-stars-desa">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card-desa fade-in">
+        <div class="testi-qmark">"</div>
+        <p class="testi-text-desa">
+          Baru masuk udah kayak ada Pasar gitu — sedikit bingung tapi
+          tempat ini emang unik! Must visit Madiun, Bali vibes!
+          Jangan lupa cobain jajan pasar-nya, itu yang bikin Srasadesa beda!
+        </p>
+        <div class="testi-footer-desa">
+          <div class="testi-avatar-desa"><i class="fa-solid fa-user"></i></div>
+          <div class="testi-info-desa">
+            <strong>@reviewer</strong>
+            <span>Lemon8 Review</span>
+            <div class="testi-stars-desa">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     LOKASI & JAM BUKA
+     ========================================================= -->
+<section id="lokasi" class="section-padding" aria-label="Lokasi dan Jam Buka">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">Kunjungi Kami</span>
+      <h2 class="section-h2">Lokasi &amp; Jam Buka</h2>
+    </div>
+
+    <div class="lokasi-inner">
+
+      <!-- Info kiri -->
+      <div class="lokasi-info-desa fade-in">
+
+        <div class="lokasi-blk">
+          <div class="lokasi-blk-label"><i class="fa-solid fa-location-dot"></i> Alamat</div>
+          <p>
+            Jl. Jawa No.8, Kartoharjo,<br>
+            Kec. Kartoharjo, Kota Madiun,<br>
+            Jawa Timur 63122
+          </p>
+        </div>
+
+        <div class="lokasi-blk">
+          <div class="lokasi-blk-label"><i class="fa-regular fa-clock"></i> Jam Buka</div>
+          <div>
+            <div class="jam-row-desa">
+              <span>Setiap Hari</span>
+              <span class="jam-open-desa">10.00 – 22.00 WIB</span>
+            </div>
+            <div class="jam-row-desa">
+              <span>Hari Libur Nasional</span>
+              <span class="jam-open-desa">Tetap Buka</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lokasi-blk">
+          <div class="lokasi-blk-label"><i class="fa-solid fa-phone"></i> Kontak</div>
+          <p><strong>081234132008</strong></p>
+          <p style="margin-top:6px;">Instagram: <strong>@srasadesa</strong> · 15K followers</p>
+        </div>
+
+        <div class="lokasi-cta-desa">
+          <a href="https://www.google.com/maps/place/Srasadesa+(Sego+Sambel+%26+Seafood)" target="_blank" rel="noopener" class="btn-lokasi-red" id="btn-gmaps">
+            <i class="fa-solid fa-location-dot"></i> Buka di Google Maps
+          </a>
+          <a href="https://instagram.com/srasadesa" target="_blank" rel="noopener" class="btn-lokasi-green" id="btn-ig">
+            <i class="fa-brands fa-instagram"></i> Instagram @srasadesa
+          </a>
+          <a href="#" target="_blank" rel="noopener" class="btn-lokasi-green" id="btn-gofood">
+            <i class="fa-solid fa-motorcycle"></i> GoFood / GrabFood
+          </a>
+          <a href="tel:081234132008" class="btn-lokasi-green" id="btn-telp">
+            <i class="fa-solid fa-phone"></i> Hubungi Langsung
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Peta kanan -->
+      <div class="lokasi-map-desa fade-in">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.4!2d111.5229138!3d-7.623184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e79bf0f85364429%3A0x295de1c3b2231d71!2sSrasadesa%20(Sego%20Sambel%20%26%20Seafood)!5e0!3m2!1sid!2sid!4v1718000000002"
+          width="100%"
+          height="380"
+          style="border:0; border-radius:10px;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Peta lokasi Srasadesa Madiun">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     CTA AKHIR — MERAH SAMBEL
+     ========================================================= -->
+<section class="cta-red" aria-label="Call to Action">
+  <div class="container">
+    <div class="cta-red-inner fade-in">
+      <span class="cta-spicy-icon">🌶</span>
+      <h2 class="cta-title">Siap Uji Level<br>Pedesmu?</h2>
+      <p class="cta-tagline">"Sego Sambel Srasadesa, Pedes e Nampol Yo!"</p>
+      <p class="cta-sub-text">
+        Kunjungi kami di Jl. Jawa No.8, Madiun —<br>
+        atau pesan lewat GoFood &amp; GrabFood.
+      </p>
+      <div class="cta-btn-row">
+        <a href="tel:081234132008" class="btn-cta-white-outline" id="cta-reservasi">
+          <i class="fa-solid fa-phone"></i> Reservasi Meja
+        </a>
+        <a href="#" target="_blank" rel="noopener" class="btn-cta-white-fill" id="cta-pesan">
+          <i class="fa-solid fa-motorcycle"></i> Pesan Online
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer role="contentinfo">
+  <div class="container">
+
+    <div class="footer-inner-desa">
+
+      <!-- Brand -->
+      <div>
+        <div class="footer-logo-desa">SRASADESA</div>
+        <div class="footer-logo-sub">Sego Sambel &amp; Seafood</div>
+        <p class="footer-tagline-desa">"Resep #WarisanRasaSrasadesa"</p>
+        <p class="footer-address-desa">
+          Jl. Jawa No.8, Kartoharjo,<br>
+          Kota Madiun, Jawa Timur 63122
+        </p>
+        <div class="footer-socials-desa">
+          <a href="https://instagram.com/srasadesa" target="_blank" rel="noopener" aria-label="Instagram Srasadesa">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.google.com/maps/place/Srasadesa" target="_blank" rel="noopener" aria-label="Google Maps">
+            <i class="fa-solid fa-map-location-dot"></i>
+          </a>
+          <a href="#" target="_blank" rel="noopener" aria-label="GoFood">
+            <i class="fa-solid fa-motorcycle"></i>
+          </a>
+          <a href="tel:081234132008" aria-label="Telepon">
+            <i class="fa-solid fa-phone"></i>
+          </a>
+        </div>
+        <div class="footer-halal-badge">
+          <i class="fa-solid fa-check"></i>
+          Halal ID35110005490350123
+        </div>
+      </div>
+
+      <!-- Navigasi -->
+      <div class="footer-col-desa">
+        <h4>Navigasi</h4>
+        <a href="#beranda">Beranda</a>
+        <a href="#menu">Menu</a>
+        <a href="#level-pedas">Level Pedas</a>
+        <a href="#suasana">Suasana</a>
+        <a href="#fasilitas">Fasilitas</a>
+        <a href="#lokasi">Lokasi</a>
+      </div>
+
+      <!-- Temukan -->
+      <div class="footer-col-desa">
+        <h4>Temukan Kami</h4>
+        <a href="https://instagram.com/srasadesa" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="#" target="_blank" rel="noopener">GoFood ↗</a>
+        <a href="#" target="_blank" rel="noopener">GrabFood ↗</a>
+        <a href="https://www.google.com/maps/place/Srasadesa" target="_blank" rel="noopener">Google Maps ↗</a>
+        <a href="tel:081234132008">Telepon Langsung ↗</a>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider-desa">
+
+    <div class="footer-bottom-desa">
+      <p>
+        &copy; <span id="year"></span> Srasadesa Madiun &nbsp;·&nbsp;
+        <a href="https://instagram.com/srasadesa" target="_blank" rel="noopener">@srasadesa</a>
+      </p>
+      <p>
+        Website oleh <a href="https://kaizen.dev" target="_blank" rel="noopener">KAIZEN</a>
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
